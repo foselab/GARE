@@ -160,13 +160,3 @@ Each use case defines `USE_CASE = UseCaseConfig(...)` with:
 4. Create `use_cases/<name>/mcp_server.py`, which calls `enforcement.bootstrap.run_mcp_server` with the binding and the configuration. Optionally create `run_scenario.py` with `run_scenario_cli`.
 5. Create `use_cases/<name>/config.py` with `USE_CASE = UseCaseConfig(...)`.
 6. Set `USE_CASE=<name>` in `.env` and start the agent.
-
----
-
-## Documentation and Wiki
-
-The theoretical details, the formal safety specifications and the guides for extending the framework to other domains are available in the Wiki:
-
-* [Architecture & Framework](https://github.com/gallizzz/agentic-mcp-framework/wiki/Architettura-&-Framework)
-* [Formal Verification with AsmetaS](https://github.com/gallizzz/agentic-mcp-framework/wiki/Formal-Verification-con-AsmetaS)
-* [Integrations and New Domains](https://github.com/gallizzz/agentic-mcp-framework/wiki/Integrazioni)
