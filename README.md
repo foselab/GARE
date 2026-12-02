@@ -4,7 +4,7 @@
 
 Framework for integrating agents based on **LangGraph** and the **Model Context Protocol (MCP)** with deterministic runtime formal verification through **AsmetaS** (Abstract State Machines).
 
-For the theoretical background, the software architecture and the ASM model specifications, see the [Project Wiki](https://github.com/gallizzz/agentic-mcp-framework/wiki).
+For the theoretical background, the software architecture and the ASM model specifications, see the [Project Wiki](https://github.com/foselab/GARE/wiki).
 
 ---
 
@@ -26,8 +26,8 @@ The [`AsmetaS-web-service`](https://github.com/foselab/AsmetaS-web-service) micr
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/gallizzz/agentic-mcp-framework.git
-cd agentic-mcp-framework
+git clone https://github.com/foselab/GARE.git
+cd GARE
 ```
 
 ### 2. Configure the environment variables
