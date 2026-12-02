@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+.venv/
+
+# Editor / OS (vary per machine)
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local documentation
+CLAUDE.md
+ARCHITECTURE.md
