@@ -13,8 +13,6 @@ from rich.panel import Panel
 
 console = Console()
 
-READ_OUTPUT_MAX_LEN = 200
-
 def _log(message: str, style: str) -> None:
     console.print(f"[{time.strftime('%X')}] {message}", style=style)
 
@@ -107,10 +105,7 @@ def _render_planner(update: Dict[str, Any]) -> None:
             console.print(Markdown(text))
 
 def _render_read_result(tool_msg: Any) -> None:
-    content = extract_text_content(tool_msg.content)
-    if len(content) > READ_OUTPUT_MAX_LEN:
-        content = content[:READ_OUTPUT_MAX_LEN] + "..."
-    _log(content, "dim green")
+    _log(extract_text_content(tool_msg.content), "dim green")
 
 def _render_formal_gate(update: Dict[str, Any]) -> None:
     verdict = update.get("guard_verdict")
