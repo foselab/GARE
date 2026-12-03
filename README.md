@@ -1,10 +1,12 @@
-# GARE
+# GARE: Goal-Aware Runtime Enforcement for LLM Agents
 
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/)
 
-Framework for integrating agents based on **LangGraph** and the **Model Context Protocol (MCP)** with deterministic runtime formal verification through **AsmetaS** (Abstract State Machines).
+Runtime enforcement framework for LLM-generated action plans that combines local safety enforcement with counterfactual plan preview (strategy **Preview-Based Goal-Aware - PGA**). The enforcer computes locally safe corrections, while an isolated executable model of the target system evaluates their effects on the remaining plan. A correction is committed only after the preview confirms compatibility with modeled safety and goal constraints; otherwise, the agent is asked to replan.
 
-For the theoretical background, the software architecture and the ASM model specifications, see the [Project Wiki](https://github.com/foselab/GARE/wiki).
+The architecture combines **LangGraph** for LLM agent orchestration, the **Model Context Protocol (MCP)** for interaction with the enforcement module, and executable **Abstract State Machine (ASM)** models to represent the target system and implement deterministic enforcement policies.
+
+For the theoretical background, the software architecture and the ASM runtime models, see the [Project Wiki](https://github.com/foselab/GARE/wiki).
 
 ---
 
